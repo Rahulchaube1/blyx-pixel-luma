@@ -1,0 +1,12 @@
+{
+  "pixel_luma": {
+    "prefix": "pixel_luma",
+    "body": "pixel_luma(${1:red}, ${2:green}, ${3:blue})",
+    "description": "Pixel Luma \u00b7 Compute integer BT.601-style luma using fixed weights 77, 150 and 29 with nearest rounding. RGB channels must be bytes."
+  },
+  "Import pixel_luma": {
+    "prefix": "use_pixel_luma",
+    "body": "use vendor::pixel_luma::pixel_luma;",
+    "description": "Import the installed Pixel Luma module"
+  }
+}
