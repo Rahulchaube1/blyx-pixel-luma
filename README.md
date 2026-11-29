@@ -6,6 +6,9 @@ Compute integer BT.601-style luma using fixed weights 77, 150 and 29 with neares
 
 Audio and image processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-pixel-luma](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-pixel-luma.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-pixel-luma)
+
 ## Function
 
 ```blyx
